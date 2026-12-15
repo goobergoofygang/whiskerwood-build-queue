@@ -1,0 +1,7 @@
+{
+    "Name" : "Build Queue",
+    "Description" : "Builds your construction sites in the order you place them by giving the oldest sites High Priority (optional Strict mode pauses the rest). Created using the Whiskerwood modkit.",
+    "Version" : "1.0",
+    "CreatedBy" : "GooberGoofyGang",
+    "EngineVersion" : "5.8"
+}

@@ -1,0 +1,34 @@
+[h1]Build Queue[/h1]
+
+Construction sites get built in the order you place them. The oldest sites that have their materials get High Priority, so builders finish one thing before starting the next instead of spreading out across the whole colony.
+
+[h2]Features[/h2]
+[list]
+[*][b]Placement order[/b]: new construction sites join the end of the queue.
+[*][b]Priority mode[/b] (default): the first sites in the queue that have their resources get High Priority; everything else stays Normal. Nothing is ever paused, so construction can't stall.
+[*][b]Strict mode[/b] (optional): also pauses every site after the head of the queue. Switching back to Priority, or turning the mod off, resumes everything it paused.
+[*][b]Skips quick jobs[/b]: repairs, rebuilds and anything that builds in under 30 seconds (graves, raft docks, plank paths) are left alone and don't take a queue slot.
+[*][b]Skips blocked sites[/b]: a site the game flags as short on resources doesn't hold up the queue; the next one gets priority instead.
+[/list]
+
+[h2]Mod Options[/h2]
+[table]
+[tr][th]Option[/th][th]Values[/th][th]Default[/th][/tr]
+[tr][td]Build Queue[/td][td]On / Off[/td][td]On[/td][/tr]
+[tr][td]Build Queue: Mode[/td][td]Priority / Strict[/td][td]Priority[/td][/tr]
+[tr][td]Build Queue: Sites at a time[/td][td]1, 2, 3, 5[/td][td]1[/td][/tr]
+[/table]
+
+[h2]Good to know[/h2]
+[list]
+[*]Pure Blueprint mod. No UE4SS or other loaders needed.
+[*]Works on existing saves. When a save loads, the queue starts in the game's load order, then new sites go to the end.
+[*]In Priority mode, sites you pause yourself are left alone.
+[*]Checks the queue every 2 seconds of unpaused game time and changes at most 4 sites per check.
+[*]Activity is written to modlog.txt in %LOCALAPPDATA%\Whiskerwood\Saved\Logs, tagged [BuildQueue].
+[/list]
+
+[h2]Feedback[/h2]
+Found a bug? Please post the [BuildQueue] lines from modlog.txt in the comments along with what you expected to happen.
+
+Created using the Whiskerwood modkit https://github.com/Whiskerwood-Modding/Whiskerwood-Project
