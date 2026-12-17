@@ -65,7 +65,7 @@ Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallF
    CustomProperties Pin (PinId=023E0D2A4FB14AD89860BD58136E73D6,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/SystemCore.ModAPI'",LinkedTo=(K2Node_CallFunction_0 CBBDA12EDD314FD6B51CDBAE5B949BAA,),)
    CustomProperties Pin (PinId=205F559456C24E619B6A4E34E9353AC9,PinName="WorldContext",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 D42EA98BAD3D4AAC997F1B606B16C692,),)
    CustomProperties Pin (PinId=4BCD434EDFE04E909984D2927A4A6F84,PinName="optionId",PinType.PinCategory="string",DefaultValue="BuildQueue.Enabled",)
-   CustomProperties Pin (PinId=D00FC258992F4E368B4F95EF462057C1,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Build Queue",)
+   CustomProperties Pin (PinId=D00FC258992F4E368B4F95EF462057C1,PinName="optionDisplayName",PinType.PinCategory="string",DefaultValue="Build Queue v1.0",)
    CustomProperties Pin (PinId=D5AEE2FC882F4D77A211BDFE18490025,PinName="Values",PinType.PinCategory="string",PinType.ContainerType=Array,LinkedTo=(K2Node_MakeArray_0 0635EC28C60F4E6F8C525B42D52307DE,),)
    CustomProperties Pin (PinId=CBE9B4F0897C40438C215C41734A4D04,PinName="DefaultValue",PinType.PinCategory="string",DefaultValue="On",)
    CustomProperties Pin (PinId=B9D75E1E8B9B4FC885D9BFF07C35870A,PinName="optionDescription",PinType.PinCategory="string",DefaultValue="On: the oldest construction sites get High Priority (Strict mode also pauses the rest). Off: releases anything it paused.",)
